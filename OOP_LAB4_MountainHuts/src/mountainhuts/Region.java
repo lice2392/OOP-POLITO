@@ -356,6 +356,7 @@ public class Region {
 						  .collect(Collectors.groupingBy(r->r.getMunicipality().getProvince(), Collectors.summingInt(r->r.getBedsNumber())));
 	}
 
+	
 	/**
 	 * Compute the maximum number of beds available in a single mountain hut per
 	 * altitude range. If the altitude of the mountain hut is not available, use the
