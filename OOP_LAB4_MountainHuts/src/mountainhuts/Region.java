@@ -193,6 +193,7 @@ public class Region {
 		return m;
 	}
 
+	
 	/**
 	 * Creates a new region and loads its data from a file.
 	 * 
@@ -309,6 +310,7 @@ public class Region {
 		return this.comuni.values().stream().collect(Collectors.groupingBy(c -> c.getProvince(), Collectors.counting()));
 	}
 
+	
 	/**
 	 * Count the number of mountain huts per each municipality within each province.
 	 * 
@@ -324,6 +326,7 @@ public class Region {
 								    );
 	}
 
+	
 	/**
 	 * Count the number of mountain huts per altitude range. If the altitude of the
 	 * mountain hut is not available, use the altitude of its municipality.
