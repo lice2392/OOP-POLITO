@@ -417,6 +417,7 @@ public class Clinic {
 		return this.dottori.values().stream().filter(d->d.getPazienti().size()>media).map(d->d.getNumBadge()).collect(Collectors.toList());
 	}
 
+	
 	/**
 	 * Retrieves the information about doctors and relative number of assigned patients.
 	 * <p>
@@ -434,6 +435,7 @@ public class Clinic {
 				           .map(d-> String.format("%3d", d.getPazienti().size()) + " : " + d.getNumBadge() + " " + d.getNome() + " " + d.getCognome())
 				           .collect(Collectors.toList());
 	}
+
 	
 	/**
 	 * Retrieves the number of patients per (their doctor's)  speciality
